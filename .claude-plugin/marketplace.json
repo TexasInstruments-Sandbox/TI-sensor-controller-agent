@@ -1,0 +1,15 @@
+{
+  "name": "TI-Sensor-Controller-Marketplace",
+  "owner": {
+    "name": "Sudesh Easwaran",
+    "email": "s-easwaran1@ti.com"
+  },
+  "plugins": [
+    {
+      "name": "TI-sensor-controller-agent",
+      "source": "./plugins/TI-sensor-controller-agent",
+      "description": "Agent with TI Sensor Controller SDK reference documentation for CC13xx/CC26xx devices. Creates, generates, builds, and flashes Sensor Controller projects through the CCStudio MCP servers (CCStudio IDE v20.5+) and the SCS CLI; includes SCCode, resource API, SCIF driver, and example references.",
+      "version": "1.0.0"
+    }
+  ]
+}
